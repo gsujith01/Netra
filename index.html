@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NETRA</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 <body>
 
@@ -29,5 +30,31 @@
                 </div>
     <button id="dispatch-open" type="button">Dispatch Mission</button>
 </header>
+    <!-- This is the main section -->
+
+    <main class="page">
+        <section class="kpi-grid">
+            <article class="kpi-card">
+                <span>ROVERS ONLINE</span>
+                <h1 id="online-count">6/6</h1>
+                <p>Active rovers count</p>
+            </article>
+            <article class="kpi-card">
+                <span>AVERAGE BATTERY</span>
+                <h1 id="average-battery">74%</h1>
+                <p>Fleet battery level</p>
+            </article>
+            <article class="kpi-card">
+                <span>OPEN ALERTS</span>
+                <h1 id="alert-count">1</h1>
+                <p>Requires attention</p>
+            </article>
+            <article class="kpi-card">
+                <span>DISTANCE TODAY</span>
+                <h1 id="distance">13.6 km</h1>
+                <p>Total simulated distance</p>
+            </article>
+        </section>
+    </main>
 </body>
 </html>

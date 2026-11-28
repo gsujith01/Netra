@@ -10,7 +10,7 @@ html {
 }
 /* Main page styling */
 body {
-    background-color: slateblue;
+    background: linear-gradient(135deg, #6E65D6 0%, #5249B0 50%, #393185 100%);
     color: beige;
     font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
@@ -34,7 +34,7 @@ button {
     margin-right: 10px;
     padding: 15px;
     border-radius: 15px;
-    background: darkblue;
+    background: radial-gradient(circle at top right, #231F66 0%, #110F38 55%, #07061C 100%);
     border-bottom: 1px solid black;
 }
 .navigation {
@@ -58,7 +58,7 @@ button {
     letter-spacing: 3px;
 }
 .brand p {
-    color: whitesmoke;
+    color: grey;
     letter-spacing: 3px;
 }
 nav {
@@ -84,4 +84,53 @@ nav a:hover {
     font-family: monospace;
     font-size: 20;
     margin-left: 10px;
+}
+
+/* Main page styling */
+.page {
+    padding: 35px 5%;
+}
+
+.page span, p {
+    color: grey;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.kpi-card {
+    background: radial-gradient(circle at top right, #231F66 0%, #110F38 55%, #07061C 100%);
+    border: 1px solid #2a4262;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.2s;
+}
+/* Card hover animation */
+.kpi-card:hover {
+    border-color: skyblue;
+    transform: translateY(-3px);
+}
+
+/* KPI Card heading labels */
+.kpi-card span {
+    color: grey;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.kpi-card h1 {
+    color:aliceblue;
+    font-size: 29px;
+    margin: 14px 0 8px;
+}
+
+.kpi-card p {
+    color: grey;;
+    font-size: 20px;
+    margin: 14px 0 8px;
 }
